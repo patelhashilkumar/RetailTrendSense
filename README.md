@@ -12,13 +12,13 @@
 <i>Daily retail records with price, stock, weather, holidays and competitor price next to units sold.</i></p>
 
 <p align="center">
-  <a href="seasonal_demand_dataset_10k.csv"><b>📊 Open the data</b></a> |
-  <a href="#️-columns"><b>🗂️ Columns</b></a>
+  <a href="seasonal_demand_dataset_10k.csv"><b>Open the data</b></a> |
+  <a href="#columns"><b>Columns</b></a>
 </p>
 
----
+<p align="center"><img src="docs/assets/divider.svg" alt="" width="100%"></p>
 
-## 🗂️ Columns
+## Columns
 
 | Group | Columns |
 |---|---|
@@ -28,9 +28,9 @@
 | Weather | `Temperature`, `Weather` |
 | Sales | `Units_Sold`, `Discount_Percentage`, `Advertising_Spend` |
 
----
+<p align="center"><img src="docs/assets/divider.svg" alt="" width="100%"></p>
 
-## 💻 Quickstart
+## Quickstart
 
 ```bash
 git clone https://github.com/patelhashilkumar/RetailTrendSense.git
